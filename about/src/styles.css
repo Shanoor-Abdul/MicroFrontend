@@ -1,0 +1,45 @@
+.about {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.about h2 {
+  margin-bottom: 0.25rem;
+  color: #1a202c;
+}
+
+.subtitle {
+  color: #718096;
+  margin-bottom: 1.5rem;
+}
+
+.section {
+  margin-bottom: 1.75rem;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.section h3 {
+  color: #2d3748;
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+}
+
+.section p {
+  color: #4a5568;
+  line-height: 1.7;
+}
+
+.section ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  color: #4a5568;
+}
+
+.section li {
+  margin-bottom: 0.5rem;
+}
