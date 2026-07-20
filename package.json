@@ -10,11 +10,13 @@
     "build:dashboard": "webpack --config dashboard/webpack.config.js --mode production",
     "build:about": "webpack --config about/webpack.config.js --mode production",
     "build:nav": "webpack --config nav/webpack.config.js --mode production",
-    "start": "concurrently \"npm run start:nav\" \"npm run start:dashboard\" \"npm run start:about\" \"npm run start:host\"",
+    "build:calculator": "webpack --config calculator/webpack.config.js --mode production",
+    "start": "concurrently \"npm run start:nav\" \"npm run start:dashboard\" \"npm run start:about\" \"npm run start:calculator\" \"npm run start:host\"",
     "start:host": "webpack serve --config host/webpack.config.js --mode development",
     "start:dashboard": "webpack serve --config dashboard/webpack.config.js --mode development",
     "start:about": "webpack serve --config about/webpack.config.js --mode development",
-    "start:nav": "webpack serve --config nav/webpack.config.js --mode development"
+    "start:nav": "webpack serve --config nav/webpack.config.js --mode development",
+    "start:calculator": "webpack serve --config calculator/webpack.config.js --mode development"
   },
   "dependencies": {
     "react": "^18.2.0",

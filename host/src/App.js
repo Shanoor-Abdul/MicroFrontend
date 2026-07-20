@@ -5,6 +5,7 @@ import './styles.css';
 const Nav = React.lazy(() => import('nav/Nav'));
 const Dashboard = React.lazy(() => import('dashboard/Dashboard'));
 const About = React.lazy(() => import('about/About'));
+const Calculator = React.lazy(() => import('calculator/Calculator'));
 
 const Home = () => (
   <div className="page">
@@ -27,6 +28,7 @@ const App = () => (
             <Route path="/" element={<Home />} />
             <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/about" element={<About />} />
+            <Route path="/calculator" element={<Calculator />} />
           </Routes>
         </Suspense>
       </main>
